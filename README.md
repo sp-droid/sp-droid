@@ -47,6 +47,7 @@
   <img align="center" src="https://raw.githubusercontent.com/sp-droid/sp-droid/main/icons/wakatime-wrapped.png" style="width:500px; height:auto;" />
 </a>
 
+---
 <a href="https://wakatime.com/@spdroid">
   <img align="center" src="https://github-readme-stats-sp-droid.vercel.app/api/wakatime?username=spdroid&layout=compact&theme=ambient_gradient" />
 </a>
